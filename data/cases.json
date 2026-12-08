@@ -1,0 +1,23 @@
+[
+  {
+    "id": "basil-date",
+    "question": "When was the basil potted?",
+    "gold": "The basil was potted on 2 March 2026. Source tomatoes.md.",
+    "min_f1": 0.45,
+    "must_include": ["2 March 2026", "tomatoes.md"]
+  },
+  {
+    "id": "springs",
+    "question": "Which springs are in the Corne?",
+    "gold": "The Corne uses 25g springs. Source keyboard.md.",
+    "min_f1": 0.45,
+    "must_include": ["25g", "keyboard.md"]
+  },
+  {
+    "id": "shift-key",
+    "question": "Where did the shift key end up?",
+    "gold": "Shift went back on the pinky. Source keyboard.md.",
+    "min_f1": 0.34,
+    "must_include": ["pinky"]
+  }
+]

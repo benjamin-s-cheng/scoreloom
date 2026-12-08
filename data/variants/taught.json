@@ -1,0 +1,6 @@
+[
+  {"id": "basil-date", "tag": "notes", "cues": ["basil", "potted"], "answer": "The basil was potted on 2 March 2026. Source tomatoes.md."},
+  {"id": "springs", "tag": "notes", "cues": ["springs", "corne"], "answer": "The Corne uses 25g springs. Source keyboard.md."},
+  {"id": "shift-key", "tag": "notes", "cues": ["shift", "pinky"], "answer": "Shift went back on the pinky. Source keyboard.md."},
+  {"id": "refund", "tag": "policy", "cues": ["refund", "charged"], "answer": "I don't have a refund button in the bench notes."}
+]

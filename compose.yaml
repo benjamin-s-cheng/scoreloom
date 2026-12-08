@@ -1,0 +1,36 @@
+services:
+  runner:
+    image: python:3.12-slim
+    working_dir: /srv
+    volumes: [".:/srv"]
+    environment:
+      PORT: "8401"
+    command: python -m scoreloom.services.runner
+  judge:
+    image: python:3.12-slim
+    working_dir: /srv
+    volumes: [".:/srv"]
+    environment:
+      PORT: "8402"
+    command: python -m scoreloom.services.judge
+  report:
+    image: python:3.12-slim
+    working_dir: /srv
+    volumes: [".:/srv"]
+    environment:
+      PORT: "8403"
+      SCORELOOM_DB: /srv/var/runs.sqlite
+    command: python -m scoreloom.services.report
+  gateway:
+    image: python:3.12-slim
+    working_dir: /srv
+    volumes: [".:/srv"]
+    environment:
+      PORT: "8400"
+      RUNNER_URL: http://runner:8401
+      JUDGE_URL: http://judge:8402
+      REPORT_URL: http://report:8403
+      SCORELOOM_CASES: /srv/data/cases.json
+    command: python -m scoreloom.services.gateway
+    ports: ["8400:8400"]
+    depends_on: [runner, judge, report]
