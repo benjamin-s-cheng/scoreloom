@@ -20,3 +20,7 @@ python scripts/up.py
 ```
 
 Python 3.10+, standard library only. The rubric, run compare, and gate are in `docs/architecture.md`.
+
+## Framework modules
+
+A FastAPI app lives in `framework_app` next to the stdlib services. Run it with `uvicorn framework_app.main:app` after installing `requirements.txt`. Each router validates a command, applies the refusal policy, and keeps rows in memory.
